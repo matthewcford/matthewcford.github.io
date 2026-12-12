@@ -169,3 +169,5 @@ h1 + h2 { margin-top: 0; }
   .site-header { padding: 2.25rem 0 1.75rem; }
   .site-title { font-size: 1.8rem; }
 }
+
+.papers p { margin: 0 0 1.1rem; }
