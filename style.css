@@ -171,3 +171,6 @@ h1 + h2 { margin-top: 0; }
 }
 
 .papers p { margin: 0 0 1.1rem; }
+
+.cover { margin: 1.5rem 0 0; }
+.cover img { display: block; width: 100%; height: auto; border-radius: 3px; }
