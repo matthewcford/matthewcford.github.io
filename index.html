@@ -33,6 +33,9 @@
     ]
   }
   </script>
+  <script type="speculationrules">
+  {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+  </script>
 </head>
 <body class="home">
   <div class="wrap">
@@ -56,13 +59,21 @@
       <p class="intro">I’m an Economics student who never quite decided what he wanted to do and ended up spending a lot of time thinking about how we make decisions. This site, and&nbsp;<a href="https://matthewford.substack.com" target="_blank" rel="noopener">my Substack</a>, are an attempt to make the various things I’ve written more accessible to people who are interested but don’t want to thrash about in the theoretical weeds.</p>
 
       <figure class="portrait">
-        <img src="/images/matthew-ford.jpg" alt="A picture of Matthew Ford sitting at a table with a laptop" width="1280" height="854">
+        <picture>
+          <source type="image/avif" srcset="/images/matthew-ford-640.avif 640w, /images/matthew-ford-960.avif 960w, /images/matthew-ford-1280.avif 1280w" sizes="(min-width: 64rem) 500px, (min-width: 38rem) 568px, calc(100vw - 2.5rem)">
+          <source type="image/webp" srcset="/images/matthew-ford-640.webp 640w, /images/matthew-ford-960.webp 960w, /images/matthew-ford-1280.webp 1280w" sizes="(min-width: 64rem) 500px, (min-width: 38rem) 568px, calc(100vw - 2.5rem)">
+          <img src="/images/matthew-ford.jpg" srcset="/images/matthew-ford-640.jpg 640w, /images/matthew-ford-960.jpg 960w, /images/matthew-ford.jpg 1280w" sizes="(min-width: 64rem) 500px, (min-width: 38rem) 568px, calc(100vw - 2.5rem)" alt="A picture of Matthew Ford sitting at a table with a laptop" width="1280" height="854" fetchpriority="high" decoding="async">
+        </picture>
       </figure>
 
       <p class="book-note">I also spent a year back at St John’s College, Oxford, researching its financial history and writing a book about what I discovered – which was much more interesting than it sounds! You can get a copy&nbsp;<a href="https://amzn.eu/d/g7iVIEz" target="_blank" rel="noopener">here</a>.</p>
 
       <figure class="cover">
-        <a href="https://amzn.eu/d/g7iVIEz" target="_blank" rel="noopener"><img src="/images/intellectual-capital.jpg" alt="Matthew Ford – Intellectual Capital: Money and Mind at St John’s College, Oxford" width="1280" height="855" loading="lazy"></a>
+        <a href="https://amzn.eu/d/g7iVIEz" target="_blank" rel="noopener"><picture>
+          <source type="image/avif" srcset="/images/intellectual-capital-640.avif 640w, /images/intellectual-capital-960.avif 960w, /images/intellectual-capital-1280.avif 1280w" sizes="(min-width: 64rem) 500px, (min-width: 38rem) 568px, calc(100vw - 2.5rem)">
+          <source type="image/webp" srcset="/images/intellectual-capital-640.webp 640w, /images/intellectual-capital-960.webp 960w, /images/intellectual-capital-1280.webp 1280w" sizes="(min-width: 64rem) 500px, (min-width: 38rem) 568px, calc(100vw - 2.5rem)">
+          <img src="/images/intellectual-capital.jpg" srcset="/images/intellectual-capital-640.jpg 640w, /images/intellectual-capital-960.jpg 960w, /images/intellectual-capital.jpg 1280w" sizes="(min-width: 64rem) 500px, (min-width: 38rem) 568px, calc(100vw - 2.5rem)" alt="Matthew Ford – Intellectual Capital: Money and Mind at St John’s College, Oxford" width="1280" height="855" loading="lazy" decoding="async">
+        </picture></a>
       </figure>
     </main>
   </div>

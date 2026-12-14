@@ -258,3 +258,5 @@ h1 + h2 { margin-top: 0; }
 .icon-x        { --icon: url("/icons/x.svg"); }
 .icon-linkedin { --icon: url("/icons/linkedin.svg"); }
 .icon-orcid    { --icon: url("/icons/orcid.svg"); }
+
+.portrait picture, .cover picture { display: block; }
