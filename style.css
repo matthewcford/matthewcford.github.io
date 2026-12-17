@@ -245,6 +245,7 @@ h1 + h2 { margin-top: 0; }
 /* Small icons for profile links (Font Awesome Free brand icons, CC BY 4.0) */
 .site-nav ul { align-items: center; }
 .site-nav .icon-start { margin-left: 0.25rem; }
+.site-nav .icon-after { margin-left: 0.25rem; }
 .site-nav .icon-link { display: inline-flex; align-items: center; padding: 0.15rem 0; }
 .icon {
   display: inline-block;
@@ -258,5 +259,6 @@ h1 + h2 { margin-top: 0; }
 .icon-x        { --icon: url("/icons/x.svg"); }
 .icon-linkedin { --icon: url("/icons/linkedin.svg"); }
 .icon-orcid    { --icon: url("/icons/orcid.svg"); }
+.icon-github   { --icon: url("/icons/github.svg"); }
 
 .portrait picture, .cover picture { display: block; }
